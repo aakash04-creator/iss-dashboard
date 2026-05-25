@@ -40,7 +40,7 @@ VITE_AI_TOKEN= https://api-inference.huggingface.co/models/mistralai/Mistral-7B-
 npm run dev
 ```
 
-Open http://localhost:5173
+
 
 ### 4. Build
 
