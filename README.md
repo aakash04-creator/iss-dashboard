@@ -17,7 +17,7 @@ A full-stack React dashboard featuring live ISS tracking, news aggregation, AI c
 ### 1. Clone & Install
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/aakash04-creator/iss-dashboard.git>
 cd iss-dashboard
 npm install
 ```
@@ -27,8 +27,8 @@ npm install
 Create a `.env` file in the root:
 
 ```env
-VITE_NEWS_API_KEY=your_newsapi_key_here
-VITE_AI_TOKEN=your_huggingface_token_here
+VITE_NEWS_API_KEY= https://newsapi.org/v2/top-headlines
+VITE_AI_TOKEN= https://api-inference.huggingface.co/models/mistralai/Mistral-7B-Instruct-v0.2
 ```
 
 - **NewsAPI key**: Sign up at https://newsapi.org with your student email
@@ -58,7 +58,7 @@ npm run build
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/<your-username>/iss-dashboard.git
+git remote add origin https://github.com/aakash04-creator/iss-dashboard.git
 git push -u origin main
 ```
 
@@ -75,8 +75,8 @@ vercel --prod
 
 1. Go to your project → Settings → Environment Variables
 2. Add:
-   - `VITE_NEWS_API_KEY` = your NewsAPI key
-   - `VITE_AI_TOKEN` = your Hugging Face token
+   - `VITE_NEWS_API_KEY` = `https://newsapi.org/v2/top-headlines`
+   - `VITE_AI_TOKEN` = `https://api-inference.huggingface.co/models/mistralai/Mistral-7B-Instruct-v0.2`
 3. Redeploy: `vercel --prod`
 
 ---
